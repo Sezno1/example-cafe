@@ -193,7 +193,7 @@ footer .wrap{display:grid;gap:var(--s3)}
  <p>Photos: Wikimedia Commons, CC0 (public domain dedication).</p>
 </div></footer>
 <script>
-(function(){var d=new Date().getDay(),r=document.querySelector('#hours tr[data-d="'+d+'"]');
+(function(){var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',weekday:'short'}).format(new Date())),r=document.querySelector('#hours tr[data-d="'+d+'"]');
 if(!r)return;r.className="now";var days=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
 var t=r.lastElementChild.textContent;document.getElementById("today").innerHTML='<span class="dot"></span><b>Today</b> · '+days[d]+', '+(t==="Closed"?"closed. Back tomorrow.":t);})();
 </script>
