@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Madrone &amp; Rye | Coffee and bakery in Grants Pass, Oregon</title>
+<meta name="description" content="Laminated pastries, breakfast and espresso in downtown Grants Pass. Open Tuesday to Sunday.">
+<style>
+@font-face{font-family:Newsreader;src:url(fonts/newsreader-latin.woff2) format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:Geist;src:url(fonts/geist-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--cream:#f4ecdd;--card:#faf5ea;--ink:#2a1c14;--mute:#6a5748;--accent:#a3411d;--line:#d8cbb2;--esp:#2a1c14;
+--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:64px;--s9:96px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:17px/1.6 Geist,system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--s5)}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500;line-height:1.05;letter-spacing:-.01em}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 var(--s6);border:2px solid var(--ink);border-radius:2px;font-weight:600;font-size:16px;text-decoration:none;background:var(--ink);color:var(--cream)}
+.btn.alt{background:transparent;color:var(--ink)}
+.btn:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+/* header */
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{white-space:nowrap;font-family:Newsreader,serif;font-size:24px;font-weight:600;text-decoration:none;letter-spacing:-.01em}
+nav{display:flex;gap:var(--s4);white-space:nowrap;font-size:15px;font-weight:500}
+nav a{text-decoration:none;padding:var(--s3) 0}
+nav a:hover{color:var(--accent)}
+nav .hide-s{display:none}
+/* hero */
+.hero{display:grid;grid-template-columns:1fr}
+.hero-img{aspect-ratio:4/3;background:url(assets/h.jpg) 50% 38%/cover}
+.hero-copy{padding:var(--s7) var(--s5) var(--s8)}
+.hero h1{font-size:clamp(52px,14vw,104px);margin:var(--s3) 0 var(--s5)}
+.hero p.lede{font-size:19px;max-width:30em;color:var(--mute)}
+.today{display:inline-block;margin:var(--s6) 0;padding:var(--s3) var(--s4);border:1px solid var(--line);background:var(--card);font-size:16px}
+.today b{font-weight:600}
+.today .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-right:var(--s2)}
+.cta{display:flex;flex-wrap:wrap;gap:var(--s3)}
+.cta .btn{flex:1 1 150px;white-space:nowrap;padding:0 var(--s4)}
+@media(min-width:760px){.cta .btn{flex:0 0 auto;padding:0 var(--s6)}}
+/* sections */
+section{padding:var(--s8) 0}
+.head{margin-bottom:var(--s7)}
+.head h2{font-size:clamp(40px,9vw,64px);margin-top:var(--s2)}
+.head p{margin-top:var(--s3);color:var(--mute);max-width:34em}
+/* menu */
+.menu{display:grid;gap:var(--s7)}
+.menu h3{font-size:30px;padding-bottom:var(--s3);border-bottom:2px solid var(--ink);margin-bottom:var(--s2)}
+.item{padding:var(--s4) 0;border-bottom:1px solid var(--line)}
+.row{display:flex;align-items:baseline;gap:var(--s3)}
+.row .n{font-weight:600}
+.row .d{flex:1;border-bottom:2px dotted var(--line);transform:translateY(-4px);min-width:16px}
+.row .p{font-variant-numeric:tabular-nums;font-weight:600}
+.item p{color:var(--mute);font-size:15px;margin-top:var(--s1);max-width:30em}
+.note{margin-top:var(--s5);font-size:14px;color:var(--mute)}
+/* special */
+.special{background:var(--esp);color:var(--cream);padding:0}
+.special .grid{display:grid}
+.special .img{aspect-ratio:4/3;background:url(assets/ci.jpg) 50% 60%/cover}
+.special .txt{padding:var(--s8) var(--s5)}
+.special .eyebrow{color:#e8a07d}
+.special h2{font-size:clamp(40px,9vw,64px);margin:var(--s3) 0 var(--s5)}
+.special p{color:#e6d9c4;max-width:30em}
+.special .price{font-family:Newsreader,serif;font-size:36px;margin-top:var(--s5);color:var(--cream)}
+.special small{display:block;margin-top:var(--s2);font-size:14px;color:#cdbda4}
+/* about */
+.about{display:grid;gap:var(--s7)}
+.about .img{aspect-ratio:3/4;background:url(assets/cr.jpg) 50% 45%/cover;max-height:520px}
+.about p{font-size:19px;max-width:32em}
+.about p+p{margin-top:var(--s4)}
+.about .sig{margin-top:var(--s5);font-size:15px;color:var(--mute)}
+/* visit */
+.visit{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.visit .cols{display:grid;gap:var(--s7)}
+table{width:100%;border-collapse:collapse;font-size:17px}
+th,td{text-align:left;padding:var(--s3) 0;border-bottom:1px solid var(--line);font-weight:400}
+td{text-align:right;font-variant-numeric:tabular-nums}
+th{font-weight:500}
+tr.now th,tr.now td{font-weight:700;color:var(--accent)}
+.visit address{font-style:normal;margin-bottom:var(--s5)}
+.visit address b{display:block;font-family:Newsreader,serif;font-size:28px;font-weight:500;margin-bottom:var(--s2)}
+.visit .cta{margin-top:var(--s5)}
+.tel{display:block;margin-top:var(--s5);font-size:15px;color:var(--mute)}
+.tel a{font-weight:600;color:var(--ink)}
+footer{padding:var(--s7) 0;font-size:14px;color:var(--mute)}
+footer .wrap{display:grid;gap:var(--s3)}
+@media(min-width:760px){
+ nav .hide-s{display:inline}
+ .hero{grid-template-columns:1fr 1fr;min-height:640px}
+ .hero-img{order:2;aspect-ratio:auto;background-position:50% 35%}
+ .hero-copy{padding:var(--s9) var(--s7) var(--s9) max(var(--s5),calc((100vw - 1120px)/2 + 24px));display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+ .menu{grid-template-columns:1fr 1fr;gap:var(--s9)}
+ .special .grid{grid-template-columns:1fr 1fr}
+ .special .img{aspect-ratio:auto;min-height:560px}
+ .special .txt{padding:var(--s9) max(var(--s5),calc((100vw - 1120px)/2 + 24px)) var(--s9) var(--s8);display:flex;flex-direction:column;justify-content:center}
+ .about{grid-template-columns:1fr 1fr;gap:var(--s9);align-items:center}
+ .visit .cols{grid-template-columns:1fr 1fr;gap:var(--s9)}
+ footer .wrap{grid-template-columns:1fr 1fr}
+ footer .wrap p:last-child{text-align:right}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="#top">Madrone &amp; Rye</a>
+<nav aria-label="Main"><a href="#menu">Menu</a><a href="#special">Special</a><a href="#about" class="hide-s">About</a><a href="#visit">Visit</a></nav></div></header>
+
+<main id="top">
+<div class="hero">
+ <div class="hero-img" role="img" aria-label="A barista holding a cappuccino with a leaf pattern in the foam"></div>
+ <div class="hero-copy">
+  <span class="eyebrow">Coffee &amp; bakery · Grants Pass</span>
+  <h1>Madrone <span style="white-space:nowrap">&amp; Rye</span></h1>
+  <p class="lede">We bake croissants and cinnamon buns before sunrise. Our espresso beans come from a Rogue Valley roaster.</p>
+  <p class="today" id="today"><span class="dot"></span><b>Today</b> · Thursday, 7 am to 3 pm</p>
+  <div class="cta"><a class="btn" href="tel:+15415550142">Order pickup</a><a class="btn alt" href="#menu">See the menu</a></div>
+ </div>
+</div>
+
+<section id="menu"><div class="wrap">
+ <div class="head"><span class="eyebrow">The menu</span><h2>Coffee, pastry, breakfast</h2><p>Everything is made in the building. The pastry case is full by 7 and the best of it is gone by noon.</p></div>
+ <div class="menu">
+  <div>
+   <h3>Coffee</h3>
+   <div class="item"><div class="row"><span class="n">Drip, house roast</span><span class="d"></span><span class="p">3.00</span></div></div>
+   <div class="item"><div class="row"><span class="n">Espresso</span><span class="d"></span><span class="p">3.25</span></div></div>
+   <div class="item"><div class="row"><span class="n">Cortado</span><span class="d"></span><span class="p">4.25</span></div><p>Equal parts espresso and steamed milk, in a small glass.</p></div>
+   <div class="item"><div class="row"><span class="n">Latte or cappuccino</span><span class="d"></span><span class="p">5.00</span></div><p>Oat milk, add 0.75.</p></div>
+   <div class="item"><div class="row"><span class="n">Honey cardamom latte</span><span class="d"></span><span class="p">5.75</span></div></div>
+   <div class="item"><div class="row"><span class="n">Hot chocolate</span><span class="d"></span><span class="p">4.50</span></div><p>Dark chocolate, whole milk, a pinch of salt.</p></div>
+  </div>
+  <div>
+   <h3>Bakery &amp; breakfast</h3>
+   <div class="item"><div class="row"><span class="n">Butter croissant</span><span class="d"></span><span class="p">4.25</span></div></div>
+   <div class="item"><div class="row"><span class="n">Brown butter scone</span><span class="d"></span><span class="p">4.00</span></div><p>Pear and thyme on weekends, plain the rest of the week.</p></div>
+   <div class="item"><div class="row"><span class="n">Rye toast, butter and jam</span><span class="d"></span><span class="p">5.50</span></div><p>Thick-cut seeded rye, cultured butter, jam of the week.</p></div>
+   <div class="item"><div class="row"><span class="n">Egg and cheddar sandwich</span><span class="d"></span><span class="p">9.50</span></div><p>Soft egg, sharp cheddar, chive mayo on a split croissant.</p></div>
+   <div class="item"><div class="row"><span class="n">Savory hand pie</span><span class="d"></span><span class="p">7.25</span></div><p>Mushroom and leek, or sausage and apple. Baked at 9.</p></div>
+   <div class="item"><div class="row"><span class="n">Yogurt, granola, fruit</span><span class="d"></span><span class="p">8.00</span></div></div>
+  </div>
+ </div>
+ <p class="note">Prices in US dollars. Gluten-free and vegan options are in the case; ask at the counter.</p>
+</div></section>
+
+<section class="special" id="special"><div class="grid">
+ <div class="img" role="img" aria-label="A swirled cinnamon bun on a white plate beside a cortado in a glass"></div>
+ <div class="txt">
+  <span class="eyebrow">This week · Tue to Sat</span>
+  <h2>Cardamom cinnamon bun</h2>
+  <p>Our laminated dough, rolled with brown sugar and ground cardamom, finished with orange glaze. Trays come out at 7&nbsp;am and 10&nbsp;am, while supplies last.</p>
+  <div class="price">6.00 <span style="font-size:18px;color:#cdbda4">&nbsp;or 9.00 with a cortado</span></div>
+  
+ </div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+ <div class="img" role="img" aria-label="A stack of freshly baked, glossy butter croissants"></div>
+ <div>
+  <span class="eyebrow">About</span>
+  <h2 style="font-size:clamp(40px,9vw,64px);margin:8px 0 24px">Small oven,<br>early start</h2>
+  <p>Madrone &amp; Rye is a twelve-seat corner shop in downtown Grants Pass. The bakers start the croissant dough two days ahead, and the first tray comes out around 5:30.</p>
+  <p>The coffee comes from a roaster just up the valley, and we pull every shot ourselves. There&rsquo;s no menu board of forty drinks, just the ones we like making.</p>
+  <p class="sig">Locals sit at the window bar; dogs are welcome on the patio.</p>
+ </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap cols">
+ <div>
+  <div class="head" style="margin-bottom:24px"><span class="eyebrow">Visit</span><h2>Find us downtown</h2></div>
+  <address><b>Grants Pass, Oregon</b>Downtown, a block from the courthouse.<br>Street parking and a free lot behind the building.</address>
+  <div class="cta"><a class="btn" href="tel:+15415550142">Order pickup</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=cafe+Grants+Pass+Oregon" rel="noopener">Open in Maps</a></div>
+  <span class="tel">Or call the counter: <a href="tel:+15415550142">(541) 555-0142</a></span>
+ </div>
+ <div>
+  <table aria-label="Opening hours" id="hours">
+   <tr data-d="1"><th scope="row">Monday</th><td>Closed</td></tr>
+   <tr data-d="2"><th scope="row">Tuesday</th><td>7 am to 3 pm</td></tr>
+   <tr data-d="3"><th scope="row">Wednesday</th><td>7 am to 3 pm</td></tr>
+   <tr data-d="4"><th scope="row">Thursday</th><td>7 am to 3 pm</td></tr>
+   <tr data-d="5"><th scope="row">Friday</th><td>7 am to 3 pm</td></tr>
+   <tr data-d="6"><th scope="row">Saturday</th><td>8 am to 3 pm</td></tr>
+   <tr data-d="0"><th scope="row">Sunday</th><td>8 am to 2 pm</td></tr>
+  </table>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <p>Example site by Connor Smith. Madrone &amp; Rye is a made-up business.</p>
+ <p>Photos: Wikimedia Commons, CC0 (public domain dedication).</p>
+</div></footer>
+<script>
+(function(){var d=new Date().getDay(),r=document.querySelector('#hours tr[data-d="'+d+'"]');
+if(!r)return;r.className="now";var days=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+var t=r.lastElementChild.textContent;document.getElementById("today").innerHTML='<span class="dot"></span><b>Today</b> · '+days[d]+', '+(t==="Closed"?"closed. Back tomorrow.":t);})();
+</script>
+</body>
+</html>
